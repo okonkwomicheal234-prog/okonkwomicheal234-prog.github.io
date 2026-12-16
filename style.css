@@ -46,7 +46,7 @@
 }
 .services{
     width: 100%;
-    height: 500px;
+    height: auto;
     background-color: none;
 }
 
@@ -125,7 +125,9 @@ section product begins
    border-radius: 30px;
     border: 1px solid blue;
 }
-
+.myproducts{
+    margin-top: 20px;
+}
 .myport h1{
     text-align: center;
     color: blue;
