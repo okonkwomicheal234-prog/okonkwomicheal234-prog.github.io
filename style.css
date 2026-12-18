@@ -214,3 +214,24 @@ section product begins
     text-align: center;
     color: blue;
 }
+.myfaq h1{
+    color: blue;
+    text-align: center;
+
+}
+.myfaq p{
+    text-align: center;
+}
+.footerimage img{
+    width: 60px;
+    height: 60px;
+    float: left;
+    border-radius: 100%;
+    margin-bottom: 10px;
+}
+#myfooter{
+     margin-top: 50px;
+     width: 100%;
+     background-color: whitesmoke;
+     padding-top: 20px;
+}
